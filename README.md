@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36507356/README.md)
 <!-- Header banner: purple to green -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,100:2ECC71&height=180&section=header&text=Hi,%20I'm%20Niahyelle%20💜&fontSize=42&fontColor=ffffff&animation=fadeIn" />
 
